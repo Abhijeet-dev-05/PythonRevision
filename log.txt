@@ -1,0 +1,13 @@
+INFO:root:New Request Came
+INFO:root:Program Completed
+INFO:root:New Request Came
+INFO:root:New Request Came
+INFO:root:Program Completed
+INFO:root:New Request Came
+ERROR:root:division by zero
+Traceback (most recent call last):
+  File "d:\PythonRevision\oops.py", line 590, in <module>
+    print(x/y)
+          ~^~
+ZeroDivisionError: division by zero
+INFO:root:Program Completed
